@@ -1,17 +1,15 @@
-Hệ điều hành: Microsoft Windows 10 Pro
-
-CPU: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
-
-RAM: 8 GB (khả dụng 7.9 GB)
-
 # Đề 9: Dãy con chung dài nhất (LCS) và Khoảng cách chỉnh sửa (Levenshtein)
 
-**Nhóm thực hiện:** `<Điền tên nhóm / danh sách thành viên - MSSV>`
+**Nhóm thực hiện: Nhóm 9 
+Thành viên:
+- Đào Quốc Việt _ 2551012023
+-
+-
 
 ## 1. Cấu trúc thư mục
 
 - `src/`
-  - `algorithms.hpp`: Cài đặt 4 chiến lược cho LCS và Levenshtein (Vét cạn, Top-down DP có ghi nhớ, Bottom-up DP bảng, DP tối ưu bộ nhớ $O(\min(m, n))$).
+  - `algorithms.hpp`: Cài đặt 4 chiến lược cho LCS và Levenshtein (Vét cạn, Top-down DP có ghi nhớ, Bottom-up DP bảng, DP tối ưu bộ nhớ "O(min(m, n))".
   - `test_correctness.cpp`: Kiểm thử tự động (9 bộ test biết sẵn đáp án + 300 bộ test ngẫu nhiên).
   - `gen_tests.cpp`: Sinh bộ dữ liệu test cố định (`seed = 2026`).
   - `benchmark.cpp`: Đo thời gian (ms) và đếm số phép so sánh ký tự, xuất `data/raw_results.csv`.
