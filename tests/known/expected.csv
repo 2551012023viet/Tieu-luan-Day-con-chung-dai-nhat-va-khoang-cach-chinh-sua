@@ -1,0 +1,7 @@
+name,m,n,expected_lcs,expected_edit
+k01_abcb_bdcab,4,5,3,3
+k02_abcbdab_bdcaba,7,6,4,5
+k03_cat_cut,3,3,2,1
+k04_kitten_sitting,6,7,4,3
+k05_same_aaaa,4,4,4,0
+k06_diff_aaaa_tttt,4,4,0,4

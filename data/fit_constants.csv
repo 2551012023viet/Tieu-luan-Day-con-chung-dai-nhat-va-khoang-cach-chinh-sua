@@ -1,0 +1,17 @@
+problem,algorithm,metric,fit_case,formula,constant_c
+LCS,brute_force,time,diff,n \cdot 2^n,7.07850963e-07
+LCS,brute_force,ops,diff,n \cdot 2^n,9.99998867e-01
+Edit,brute_force,time,diff,(3+2\sqrt{2})^n / \sqrt{n},2.41329821e-06
+Edit,brute_force,ops,diff,(3+2\sqrt{2})^n / \sqrt{n},2.83301530e-01
+LCS,top_down,time,diff,n^2,1.00867538e-05
+LCS,top_down,ops,diff,n^2,1.00000000e+00
+LCS,bottom_up,time,random,n^2,4.61489263e-06
+LCS,bottom_up,ops,random,n^2,1.00000000e+00
+LCS,space_opt,time,random,n^2,2.68983092e-06
+LCS,space_opt,ops,random,n^2,1.00000000e+00
+Edit,top_down,time,diff,n^2,1.39784678e-05
+Edit,top_down,ops,diff,n^2,1.00000000e+00
+Edit,bottom_up,time,random,n^2,4.24551798e-06
+Edit,bottom_up,ops,random,n^2,1.00000000e+00
+Edit,space_opt,time,random,n^2,3.13032080e-06
+Edit,space_opt,ops,random,n^2,1.00000000e+00
