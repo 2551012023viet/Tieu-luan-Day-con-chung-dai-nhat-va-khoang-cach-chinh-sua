@@ -66,7 +66,11 @@ g++ -std=c++17 -O2 -Wall -Wextra "-Wl,--stack,67108864" "src\benchmark.cpp" -o "
 # 4. Vẽ lại toàn bộ đồ thị và bảng thống kê từ data/raw_results.csv
 python "scripts\plot_graphs.py"
 
-# 5. Chạy ứng dụng minh họa căn chỉnh DNA
+# 5. So số liệu vừa đo với bản đã commit, rồi trả lại bản đã commit
+python "scripts\compare_results.py"
+git restore data plots tests
+
+# 6. Chạy ứng dụng minh họa căn chỉnh DNA
 g++ -std=c++17 -O2 -Wall -Wextra "src\dna_demo.cpp" -o "dna_demo.exe"
 .\dna_demo.exe
 # Hoặc truyền hai chuỗi tùy chọn:
