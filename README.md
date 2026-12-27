@@ -3,8 +3,8 @@
 **Nhóm thực hiện: Nhóm 9 
 Thành viên:
 - Đào Quốc Việt _ 2551012023
--
--
+- Ngô Nguyễn Minh Thiện _ 2551012017
+- HteinThar La Min Wai _ 255101N302
 
 ## 1. Cấu trúc thư mục
 
